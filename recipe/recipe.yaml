@@ -1,16 +1,15 @@
 schema_version: 1
 
 context:
-  name: fastapi-cli
-  version: "0.0.32"
+  version: "0.0.34"
 
 package:
-  name: ${{ name|lower }}
+  name: fastapi-cli
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/fastapi_cli-${{ version }}.tar.gz
-  sha256: 38024d2345275e1b37ce8848727a580d84901b570e96b3256d9d36a9a5039424
+  url: https://pypi.org/packages/source/f/fastapi-cli/fastapi_cli-${{ version }}.tar.gz
+  sha256: 7eeb74cf83edd75d22a9289713db03d8a0be3ed7a8daa48a3703a12d4f2a4615
 
 build:
   number: 0
@@ -28,13 +27,16 @@ requirements:
   run:
     - python >=${{ python_min }}
     - rich-toolkit >=0.14.8
-    - tomli >=2.0.0
-    - typer >=0.16
+    - typer >=0.26.1
     - uvicorn-standard >=0.15.0
 tests:
   - python:
       imports:
         - fastapi_cli
+      pip_check: true
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
   - requirements:
       run:
         - fastapi
@@ -46,7 +48,7 @@ about:
   summary: Run and manage FastAPI apps from the command line with FastAPI CLI. 🚀
   license: MIT
   license_file: LICENSE
-  homepage: https://github.com/tiangolo/fastapi-cli
+  homepage: https://github.com/fastapi/fastapi-cli
 
 extra:
   recipe-maintainers:
