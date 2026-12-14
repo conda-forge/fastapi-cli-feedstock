@@ -3,7 +3,7 @@ About fastapi-cli-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/fastapi-cli-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/tiangolo/fastapi-cli
+Home: https://github.com/fastapi/fastapi-cli
 
 Package license: MIT
 
