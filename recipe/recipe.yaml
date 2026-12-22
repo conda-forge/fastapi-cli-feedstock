@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.0.34"
+  version: "0.0.35"
 
 package:
   name: fastapi-cli
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/f/fastapi-cli/fastapi_cli-${{ version }}.tar.gz
-  sha256: 7eeb74cf83edd75d22a9289713db03d8a0be3ed7a8daa48a3703a12d4f2a4615
+  sha256: 81bf6e05d796e2ba5d8fde405d2f38b335cf302946d69c63a545530d74cbbfeb
 
 build:
   number: 0
